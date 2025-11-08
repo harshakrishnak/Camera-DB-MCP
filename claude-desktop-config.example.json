@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "camera-db": {
+      "command": "node",
+      "args": [
+        "/Users/harshakrishnak/Projects/CameraDBMCP/dist/index.js"
+      ],
+      "description": "CCTV Camera Database MCP Server - Query 10,000 cameras with natural language"
+    }
+  }
+}
+
